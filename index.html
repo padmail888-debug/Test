@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Landing page oficial de Michelle Linares IA: consultoría, formación y estrategias de inteligencia artificial para marcas y negocios."
+    />
+    <title>Michelle Linares IA | Marca Personal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header" id="inicio">
+      <nav class="nav container">
+        <a href="#inicio" class="brand">Michelle Linares IA</a>
+        <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+        <ul class="nav-links">
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#resultados">Resultados</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <section class="hero container">
+        <p class="tag">Estrategia + IA + Marca Personal</p>
+        <h1>Impulsa tu crecimiento con inteligencia artificial aplicada a tu negocio.</h1>
+        <p>
+          Te ayudo a convertir la IA en resultados reales: posicionamiento, productividad y
+          ventas con una estrategia clara y accionable.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#contacto">Trabajemos juntas</a>
+          <a class="btn ghost" href="https://www.instagram.com/michellelinares_ia/" target="_blank" rel="noopener noreferrer">Ver Instagram</a>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="section container" id="sobre-mi">
+        <div class="section-title">
+          <h2>Sobre mí</h2>
+          <p>
+            Soy Michelle Linares, especialista en IA y estrategia digital. Mi enfoque combina
+            tecnología, comunicación y marketing para ayudarte a diferenciar tu marca.
+          </p>
+        </div>
+        <div class="cards two">
+          <article class="card">
+            <h3>Visión estratégica</h3>
+            <p>
+              Diseño planes personalizados para que tu marca use IA de forma práctica, rentable y
+              sostenible.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Implementación real</h3>
+            <p>
+              No solo teoría: creamos flujos, contenidos y sistemas que ahorran tiempo y elevan tus
+              resultados.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section alt" id="servicios">
+        <div class="container">
+          <div class="section-title">
+            <h2>Servicios</h2>
+            <p>Soluciones pensadas para profesionales, emprendedores y equipos en crecimiento.</p>
+          </div>
+          <div class="cards three">
+            <article class="card">
+              <h3>Mentorías 1:1</h3>
+              <p>Sesiones personalizadas para definir estrategia, herramientas y ejecución.</p>
+            </article>
+            <article class="card">
+              <h3>Consultoría para marcas</h3>
+              <p>
+                Optimización de procesos con IA en marketing, creación de contenido y productividad.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Formación para equipos</h3>
+              <p>
+                Capacitaciones prácticas para aplicar IA de inmediato en tareas clave del negocio.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container" id="resultados">
+        <div class="section-title">
+          <h2>Lo que puedes conseguir</h2>
+        </div>
+        <ul class="results-list">
+          <li>✅ Ahorro de tiempo en creación de contenido y tareas repetitivas.</li>
+          <li>✅ Mayor claridad en tu propuesta de valor y posicionamiento digital.</li>
+          <li>✅ Mejor conversión gracias a estrategias más inteligentes.</li>
+          <li>✅ Presencia de marca sólida y consistente en redes profesionales.</li>
+        </ul>
+      </section>
+
+      <section class="section cta" id="contacto">
+        <div class="container cta-box">
+          <h2>¿Lista para escalar tu marca con IA?</h2>
+          <p>
+            Escríbeme y cuéntame tu objetivo. Te responderé con una propuesta adaptada a tu etapa y
+            necesidades.
+          </p>
+
+          <form class="contact-form" id="contactForm">
+            <label>
+              Nombre
+              <input type="text" name="nombre" required placeholder="Tu nombre" />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" required placeholder="tu@email.com" />
+            </label>
+            <label>
+              Objetivo
+              <textarea name="objetivo" rows="4" required placeholder="¿Qué te gustaría lograr?"></textarea>
+            </label>
+            <button type="submit" class="btn primary">Enviar mensaje</button>
+          </form>
+
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/michellelinaresia/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://www.instagram.com/michellelinares_ia/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Michelle Linares IA. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
